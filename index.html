@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <h1>Rock Paper Scissors</h1>
+    <div class="choices">
+        <div class="choice" id="rock">
+            <img src="https://media.licdn.com/dms/image/sync/v2/D5627AQFJXKy7w6dxiw/articleshare-shrink_800/articleshare-shrink_800/0/1721422742405?e=2147483647&v=beta&t=IU6iTJmn9hJ0nYmNg-RQ5Y2y41HW_O2GHHwYdSSLFLc" alt="Rock" />
+        </div>
+        <div class="choice" id="paper">
+            <img src="data:image/jpeg;base64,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" alt="Paper" />
+        </div>
+        <div class="choice" id="scissors">
+            <img src="https://media.geeksforgeeks.org/wp-content/uploads/20210705223721/scissor.jpeg" alt="Scissors" />
+        </div>
+    </div>
+
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p>You</p>
+        </div>
+        <div class="score">
+            <p id="comp-score">0</p>
+            <p>Comp</p>
+        </div>
+    </div>
+
+    <div class="msg-container">
+        <p id="msg">Play your move</p>
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
